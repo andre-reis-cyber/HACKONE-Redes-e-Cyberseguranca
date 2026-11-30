@@ -131,4 +131,11 @@ Uma ferramenta para orquestrar todas as etapas e manter tudo automatizado, que t
 Ferramentas de Esteira - Jenkins, Spinnaker, CircleCI, Azure DevOps, AWS CodePipeline
 Ferramentas para compilação - Jenkins, Circle CI, Travis CI, Bamboo, TeamCity
 
+Como próximo passo precisamos automatizar os testes em todas as fases da esteira para garantir a qualidade
+Teste unitários, testes integrados, testes de componente, testes de usabilidade, testes de acessibilidades, testes funcionais, testes manuais
+Ferramentas - Testes unitários: NUnit, Junit, Jasmine, Pytest, Análise estática de código: Roslyn, SonarQube
+Nessa hora saimos um pouco do DevOps e começamos a falar mais de DevSecOps onde a ideia é incluir segurança em todo o processo de planejamento, desenvolvimento, implantação e operação para garatir a qualidade
+Práticas para um desenvolvimento seguro - Validação de entrada de dados, Monitoramento do status de seguranças de dependencias, Autenticação e gerenciamento de senhas, Criptografia, etc
+Ferramentas de Segurança - SonarQube, Aqua, Calico, AppScan on Cloud
+
 ===============================================================================================================================================================================================================================================================================
