@@ -138,4 +138,10 @@ Nessa hora saimos um pouco do DevOps e começamos a falar mais de DevSecOps onde
 Práticas para um desenvolvimento seguro - Validação de entrada de dados, Monitoramento do status de seguranças de dependencias, Autenticação e gerenciamento de senhas, Criptografia, etc
 Ferramentas de Segurança - SonarQube, Aqua, Calico, AppScan on Cloud
 
+Provisionamento de Infraestrutura
+Em nuvem precisamos cuidar da aplicação e também da infra
+IaC - Infraestrutura como código - Método para criarmos atualizarmos e deletarmos infra de forma eficiente, passando a ser versionanda como a nossa aplicação 
+Garante agilidade na criação de ambientes, Ambientes podem ser criados e desligados sob demanda, rastreabilidade de alterações no ambient, Auditoria e Compliance, Ambientes pode mser identicos e repetíveis de forma confiavel
+Ferramentas - Terraform, Pulumi, AWS CloudFormation, Google Deployment Manager
+
 ===============================================================================================================================================================================================================================================================================
