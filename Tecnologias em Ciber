@@ -133,7 +133,7 @@ Ferramentas para compilação - Jenkins, Circle CI, Travis CI, Bamboo, TeamCity
 
 Como próximo passo precisamos automatizar os testes em todas as fases da esteira para garantir a qualidade
 Teste unitários, testes integrados, testes de componente, testes de usabilidade, testes de acessibilidades, testes funcionais, testes manuais
-Ferramentas - Testes unitários: NUnit, Junit, Jasmine, Pytest, Análise estática de código: Roslyn, SonarQube
+Ferramentas de Testes unitários: NUnit, Junit, Jasmine, Pytest, Análise estática de código: Roslyn, SonarQube
 Nessa hora saimos um pouco do DevOps e começamos a falar mais de DevSecOps onde a ideia é incluir segurança em todo o processo de planejamento, desenvolvimento, implantação e operação para garatir a qualidade
 Práticas para um desenvolvimento seguro - Validação de entrada de dados, Monitoramento do status de seguranças de dependencias, Autenticação e gerenciamento de senhas, Criptografia, etc
 Ferramentas de Segurança - SonarQube, Aqua, Calico, AppScan on Cloud
@@ -144,4 +144,10 @@ IaC - Infraestrutura como código - Método para criarmos atualizarmos e deletar
 Garante agilidade na criação de ambientes, Ambientes podem ser criados e desligados sob demanda, rastreabilidade de alterações no ambient, Auditoria e Compliance, Ambientes pode mser identicos e repetíveis de forma confiavel
 Ferramentas - Terraform, Pulumi, AWS CloudFormation, Google Deployment Manager
 
+Implantação e Gestão de Configuração
+Estratégias de implantação:
+In-Place - Utiliza a mesma infraestrutura ja existente para realizar a implantação da nova versão (Forma de implantação mais rápida, porém gera indisponibilidade do sistema)
+Rolling Update -  Utiliza a mesma ou uma nova infraestrutura sendo feita a implantação de forma gradual (Não há indisponibilidade no sistema, porém o tempo aumenta e depende da quantidade de máquinas e quantas serão atualizadas juntas)
+Blue/Green Deployment - Liberação da nova versão com dois ambiente diferentes (Não há indisponibilidade no sistema e reversão é facilitada, porém apressenta maior custo por ter dois ambientes rodando em paralelo)
+Ferramentas - Ansible, Puppet, Chef, Salt
 ===============================================================================================================================================================================================================================================================================
