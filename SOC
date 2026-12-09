@@ -1,0 +1,26 @@
+==================================================================================================================================================================================================================================================================================
+Introdução a SOC
+
+Triade CIA - Confidencialidade, Integridade e Disponibilidade
+Um modelo fundamental em cibersegurança que define os 3 pilares principais da proteção de informações
+
+Ameaças
+Podem ser classificadas em diversas categorias, entre elas:
+Malware, Phishing, Ataques DoS ou DDoS, Exploits
+
+Vulnerabilidades
+Fraquezas em sistemas ou processos que podem ser exploradas
+Softwares desatualizados, Senhas fracas, Configurações inadequadas
+
+Riscos
+A probabilidade de uma ameaça explorar uma vulnerabilidade, resultando danos a ativos
+Identficação de ativos, Análise de impactos, Mitigação
+
+Ativos
+Em cibersegurança são todos os recursos que precisam ser protegidos
+Dados, Infraestrutura, Pessoas
+A proteção eficaz desses ativos é crucial para a segurança e requer uma abordagem integrada que considere a triade CIA, as ameaças, vulnerabilidade e riscos associados
+
+
+==================================================================================================================================================================================================================================================================================
+
