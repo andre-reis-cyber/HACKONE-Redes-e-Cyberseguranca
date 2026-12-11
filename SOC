@@ -21,6 +21,34 @@ Em cibersegurança são todos os recursos que precisam ser protegidos
 Dados, Infraestrutura, Pessoas
 A proteção eficaz desses ativos é crucial para a segurança e requer uma abordagem integrada que considere a triade CIA, as ameaças, vulnerabilidade e riscos associados
 
+Eventos VS Incidentes
+
+Eventos refere-se a qualquer atividade que ocorre dentro de um sistema ou rede (logins, acessos a arquivos, alteração de configuração, etc)
+Na maioria das vezes são registros normais de operações e são essenciais para auditoria e detecção de padrões que podem indiciar problemas futuros
+
+Incidentes é um evento ou série de eventos que resulta em uma violação da segurança da informação ou que compromete a Triade CIA
+Podem incluir ataques ciberneticos, vazamentos de dados, malware, etc. sua gestão é crucial para minimizar danos e restaurar a normalidade apos uma violação
+
+A distinção entre os dois é vital para a implementação de uma estratégia eficaz de cibersegurança
+O monitoramento continuo de eventos permite que as organizações identifiquem padrões que podem levar a incidentes e a capacidade de responder rapidamente os incidentes é importante para proteger ativos e informações
+
+Resposta a Incidentes - IR
+Envolve a preparação, detecção e resposta a eventos de segurança que possam comprometer a triade CIA de sistemas e dados
+É um conjunto de práticas e procedimentos que visam identificar, gerenciar e mitigar os efeitos de incidentes de segurança cibernética
+Fases da IR:
+- Prepação (desenvolvimento de politicas, procedimentos e ferramentas necessárias)
+- Detecção e análise (Monitoramento de sistemas e rede para identificar atividades suspeitas)
+- Contenção, Erradicação e Recuperação (A contenção do incidente, juntamente com a erradicação da causa raiz e a restauração dos sistemas afetados)
+- Pós-incidente (Analise pós-incidente para entender o que ocorreu, como foi tratado e como evitar)
+
+Políticas de Segurança 
+Diretrizes e normas estabelecidas para proteger informações, ativos e operações contra ameaças e riscos
+As políticas são essenciais para:
+- Proteger ativos
+- Mitigar Riscos
+- Conformidade Legal
+- Cultura de Segurança
+Uma política de segurança eficaz deve conter Objetivos e Escopo, Classificação da Informação, Controle de Acesso, Gerenciamento de Incidentes, Treinamento e Conscientizações e Revisão e Atualização
 
 ==================================================================================================================================================================================================================================================================================
 
