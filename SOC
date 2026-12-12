@@ -1,4 +1,4 @@
-==================================================================================================================================================================================================================================================================================
+===============================================================================================================================================================================================================================================================================
 Introdução a SOC
 
 Triade CIA - Confidencialidade, Integridade e Disponibilidade
@@ -50,5 +50,109 @@ As políticas são essenciais para:
 - Cultura de Segurança
 Uma política de segurança eficaz deve conter Objetivos e Escopo, Classificação da Informação, Controle de Acesso, Gerenciamento de Incidentes, Treinamento e Conscientizações e Revisão e Atualização
 
-==================================================================================================================================================================================================================================================================================
+===============================================================================================================================================================================================================================================================================
+O que é um SOC + Componentes
 
+SOC (Security Operation Center)
+É a unidade estratégica responsável pela defesa proativa e reativa de uma organização, opera como um sistema nervoso central, integrando pessoas, processos e tecnologias para:
+- Coleta e correlação de dados
+- Análise e detecção 
+- Orquestração e automação
+- Resposta a incidentes
+- Monitoramento Contínuo
+- Gerenciamento de Ativos e vulnerabilidades
+- Armazenamento e investigação forense
+
+Componentes de um SOC 
+
+Essenciais - SIEM, SOAR, EDR/XDR, DLP, IDS/IPS, Threat Intelligent Platform, DFIR NTA/NDR, NGFW e Vulnerability Management Tools (Sem eles o SOC não funciona como um SOC avançado)
+Complementar - UEBA, CASB, IAM, PAM, Deception Technology, Sandboxing, SOCaaS, CTI, Log Management, Bare-Metal Recovery (Aumentam eficiencia e profundidade) 
+
+SIEM (Security Information and Event Manager)
+Coleta, analisa e correlaciona dados de segurança de diferentes fontes para detectar e responder a ameaças em tempo real, transformando logs brutos em formatos legíveis e de facil interpretação
+Funcionalidades:
+- Coleta de Dados
+- Análise de Dados
+- Correlações
+- Alertas
+- Relatórios
+Gera diversos benefícios e entre eles estão a Detecção proativa de ameaças, Respostas rápidas a incidentes, Conformidades e Visibilidade Centralizada
+
+Componentes do SIEM
+
+Principais - Coletor de Logs, Banco de Dados, Motor de Correlação, Interface do Usuário, Módulos de Analise 
+
+EDR/XDR (Endpoint Detection and Response/Extended Detection and Response)
+EDR é uma solução de segurança que se concentra na detecção e resposta a ameaças em endpoints (computadores, dispositivos moveis, etc)
+Ele analisa dados de atividades em tempo real permitindo que a equipe de segurança identifique comportamentos suspeitos e responda rapidamente
+XDR é um evolução do EDR que amplia a detecção e resposta além dos endpoints, integrando dados de várias fontes (servidores, redes, aplicativos)
+Fornece uma visão mais holística da segurança, permitindo a identificação de ameaças que podem não ser visiveis em um unico ponto de dados 
+
+Limitações do SIEM em comparação com EDR/XDR 
+- Depende de eventos que ja foram gerados - ele é mais reativo
+- Pode ver que um IP acessou um host mas não o que foi feito dentro do endpoint
+- Não isola maquinas, nao mata processos, nao faz dump de memoria por conta propria 
+
+Com um SIEM voce sabe que um usuario logou em 3 maquinas, ja com um XDR voce tambem sabe o que ele executou, quais arquivos mexeu, se houve persistencia e o sistema pode ate isolar a maquina automaticamente
+
+Semelhanças - Coleta de Dados, Análise de Segurança, Automação, 
+Diferenças - Foco, Correlações, Resposta a Incidentes
+
+NGFW (Next Generation Firewall)
+É a evolução dos firewalls tradicionais que vai além do simples controle de trafego por portas e IPs, atuando com inteligencia, contexto e inspeção profunda para detectar e bloquear ameaças modernas
+Suas principais funcionalides são: 
+- Inpeção Profunda de Pacotes (DPI)
+- IPS integrado (Intrusion Prevention System)
+- Controle de Aplicações (App Control)
+- Controle por identidade
+- Filtragem Web e DNS
+- Threat Intelligence Integrada
+- Sandboxing
+- Inspeção SSl/TLS
+- Visibilidade e Correlação
+
+Benefícios
+- Proteção contra ameaças avançadas
+- Controle granular
+- Redução d complexidade
+- Conformidade regulatória
+- Reduz superficie de ataques
+- Impede movimentações laterais
+- Melhora a governança de rede
+- Detecta ameaças antes de atingirem o endpoint
+- Fortalece a segurança perimetral e distribuida (on-premises e cloud) 
+
+SOAR (Security Operation, Automation and Response
+Um conjunto de ferramentas e processos que permitem que as equipes de segurança integrem suas operações, automatizem tarefas repetitivas e respondam rapidamente a incidentes de segurança
+Com o aumento das ameaças e a crescente complexidade dos ambientes de TI o SOAR se tornou uma necessidade para muita organizações pois permite uma rapida adaptação e melhora a postura da segurança
+Suas funcionalidades são a Integração de diferentes ferramenta e sistemas de segurança para elas trabalharem juntas, a automação de tarefas repetitivas (coleta de dados, análise de logs, etc), o desenvolvimento de playbooks que definem etapas a serem seguidas em resposta
+a diferentes tipos de aciedentes e a geração de relatórios detalhados sobre incidentes de segurança
+Apesar dos diversos beneficios o SOAR tambem apresenta desafios como a complexidade de integraçaõ, necessidade de treinamento e o custo inicial
+
+DFIR
+
+
+
+
+CTI
+
+
+
+
+IDS/IPS
+
+
+
+
+NTA/NDR
+
+
+
+
+DLP
+
+
+
+
+
+===============================================================================================================================================================================================================================================================================
