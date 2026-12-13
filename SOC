@@ -129,30 +129,81 @@ Suas funcionalidades são a Integração de diferentes ferramenta e sistemas de 
 a diferentes tipos de aciedentes e a geração de relatórios detalhados sobre incidentes de segurança
 Apesar dos diversos beneficios o SOAR tambem apresenta desafios como a complexidade de integraçaõ, necessidade de treinamento e o custo inicial
 
-DFIR
+DFIR (Digital Foresnsics and Incident Response)
+Conjunto de práticas que envolve a coleta, preservação , análise e apresentação de evidências digitais em casos de incidente de segurança
+Seu objetivo é entender a natureza do incidente, idetificar a origem e o impacto e fornecer informações que ajudem a prevenir futuros ataques 
+A integração do DFIR com SOC ajuda a maximizar a eficacia das operações com o compartilhamento de informações, a resposta rapida a incidentes e o aprendizado continuo
 
+CTI (Cyber Threate Intelligence)
+É a coleta e análise de informações sobre ameaças cibernéticas, serve para ajudar as empresas a entender o cenário de ameaças permintindo elas a tomar decisões informadas sobre como se proteger
+Temos 3 categorias de Threat Intelligence - Inteligencia Tática, Operacional e Estratégica
+A implementação de um CTI é vital para Melhorar a postura a segurança, Aumentar a eficiencia Operacional, Facilitar a tomada de Decisões
 
+IDS/IPS (Sistema de Detecção de Intrusão/ Sistema de Prevenção de Intrusão)
+IDS são ferramentas que monitoram redes ou sistemas em busca de atividades maliciosas ou violações de políticas de segurança e geram alertas quando detectam comprtamentos suspeitos
+IPS além de detectar também tomam medidas para bloquear ou prevenir as atividades maliciosas em tempo real
+A integração deles com o SOC é crucial para permitir que as equipes de segurança tenham visibilidade em tempo real e uma resposta rapida
 
+IDS
+- Monitoramento Passivo
+- Detecção de Assinaturas
+- Análise Comportamental
+- Geração de alertas
+- Análise Forense
+- Correlação
 
-CTI
+IPS
+- Bloqueio Ativo
+- Prevenção em Tempo Real
+- Aplicação de Políticas
+- Quarentena
+- Rate Limiting e Controle de Bandwith
+- Integração com Firewalls
 
+Muitas plataformas de SIEM ja possuem funcionalidades de IDS e IPS integrados
+Essa integração entre as ferramentas possibilita algumas funcionalidades a mais, como:
+- Correlação Avançada
+- Machine Learning Integrado
+- Resposta Automatizada
+- Análise de Comportamento do Usuário
+- Threat Intelligence
+- Asset Management
+- Timeline de Ataques
+- Análise Cross-Layer
+- Orchestration
+- Case Management
+- Hunting Proativo
 
+NIDS (Network-based Intrusion Detection System)
+Sistema de detecção de intrusão posicionado em pontos estratégicos da rede (switch com porta espelhada/SPAN, TAP, gateway)
+Ele monitora o tráfego que circula entre os dispositivos: pacotes, protocolos, fluxos e padrões de comunicação, e gera alertas ao identificar assinaturas de ataque, anomalias ou violação de política
+Vantagens - Visão Ampla da Rede, Baixo Impacto nos Hosts, Detecção Precoce e Independência de SO
 
+HIDS (Host-based Intrusion Detection System)
+Sistema de detecção de intrusão instalado diretamente em um host (servidor, estação de trabalho, notebook)
+Ele monitora a atividade interna da máquina: logs do sistema, integridade de arquivos, processos, chamadas de sistema, alterações de registro e configurações, e gera alertas ao identificar comportamento suspeito ou violação de política
+Vantagens - Visibilidade Profunda, Detecção de Insider Threats, Análise de Tráfego Criptografado e Context-Aware
 
-IDS/IPS
+Comparação
+HIDS: atua no host, com foco em profundidade e contexto (arquivos, processos, logs). Detecta ameaças internas e analisa atividade mesmo de tráfego criptografado, mas exige agente em cada máquina e consome recursos
+NIDS: atua na rede, com foco em amplitude e detecção precoce (pacotes e fluxos). Cobre vários dispositivos com um só sensor e sem impacto nos hosts, mas tem pouca visibilidade de tráfego criptografado e não enxerga o que acontece dentro da máquina
 
+NTA/NDR (Network Traffic Analysis/Network Detection and Response)
+NTA é uma tecnica usada para monitor e analisar o trafego que circula dentro de uma rede
+Ele captura e examina os pacotes de dados e padrões de comunicação entre dispositivos na rede
+Seus beneficios são a visibilidade profunda do que acontece na rede, identificação rapida de ataques e suporte a resposta rapida
+NDR é a evolução do NTA, que alem do monitoramento também oferece capacidades para responder automaticamente 
+Atua com o isolamento de dispostivos infectados, bloqueio de conexões suspeitas, geração de aletas e automação de playbooks com resposta a incidentes
+Essas duas ferramentas ficam monitorando o trafego da rede em pontos estratégicos e capturam os dados e analisam em tempo real para a detecção  de atividades suspeitas
 
-
-
-NTA/NDR
-
-
-
-
-DLP
-
-
-
-
+DLP (Data Loss Prevention)
+Conjunto de tecnologias, processos e praticas para detectar e prevenir a perda, uso indevido ou acesso não autorizado a dados confidenciais
+Seus objetivos são a identificação de Dados Sensiveis, o Monitoramento do Fluxo de Dados, a Prevenção da Perda de Dados e a Garantia da Conformidade
+Seus principais componentes:
+- Descoberta de Dados
+- Monitoramento de Conteúdo
+- Análise de Comportamento
+- Aplicação de Políticas
+- Relatórios e Auditoria
 
 ===============================================================================================================================================================================================================================================================================
