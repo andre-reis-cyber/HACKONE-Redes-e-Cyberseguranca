@@ -14,5 +14,51 @@ Na segurança a IA também e utilizada
 Como por exemplo para validar grandes quantidades de emails com base em dados para identificar se é um SPAM ou se pode conter ameaças
 Também e usada para monitorar tráfego de rede, detectar anomalias, analisar logs e responder um incidente
 
-==================================================================================================================================================================================================================================================================================
+Diferenças entre algoritmos tradicionais e IA
+Um algoritmo tradicional é um conjunto de instruções pré-definidas que processa entradas para gerar saídas
+Um modelo de IA trabalha diferente, se adaptando as instruções e vai aprendendo conforme o uso
 
+Principais algoritmos de ML 
+Machine Learning é o subconjunto da IA que se concentra na consctrução de sistemas que aprendem e são aprimorados a medida que consome mais dados
+Modelos de aprendizado:
+Supervisionado - Treinamento com dados rotulados com ovjetivo de prever um resultado conhecido (Regressão Linear, Regressão Logística, KNN, Decision Trees/Random Forest, SVM)
+Não Supervisionado - Dados sem rótulo com objetivo de encontrar padrões, grupos ou estruturas ocultas (K-Means, Hierarchical Clustering, PCA)
+Reforço - Aprende por tentativa e erro, ajustando ações em tempo real (Conceito - Observar, selecionar ação, agir, obeter recompensa ou penalidades, atualização/aprendizado, repetir até encontrar uma política otima)
+
+Ética e Impacto Social da IA
+Principios Éticos da IA
+- Transparencia - decisões explicáveis
+- Justiça - evitra vieses e discriminação
+- Responsabilidade - quem responde por erros
+- Privacidade - proteger dados pessoais
+- Beneficio social - priorizar o bem estar coletivo
+
+==================================================================================================================================================================================================================================================================================
+Tipos de Inteligencia Artificial
+
+Inteligencia Artificial Estreita (ANI) - ML que se especializa a um problema
+Inteligencia Artificial Geral (GNI) - Um computador inteligente como um humano
+Superinteligencia Artificial (ASI) - Muito mais inteligente que o melhor cerebro humano
+
+IA fraca ou limitada - ANI
+Projetada a uma tarefa especifica, que nao possui consciencia ou raciocinio e só segue algoritmos
+Vulneravel a ataques e nao prevê cenários diversos
+Assistentes Virtuais, Reconhecimento de Voz, etc
+Eficiente em tarefas especificas e baixo custo, porém falta de autonomia e necessidade de atualização constante de regras
+
+Inteligencia Artificial Geral - GNI
+Autonoma e contínua realizando multiplas tarefas, que pode necessitar de intervenção humana 
+Capaz de criar robôs que aprendem qualquer profissão e generalizar a cada contexto necessário
+
+Superinteligencia Artificial - ASI
+Uma inteligencia que supera o racíocinio humano em todos os aspectos
+Autonomia total de aprendizado com consciencia avançada, evolução exponencial e raciocinio criativo
+
+==================================================================================================================================================================================================================================================================================
+Frameworks e Ecossistemas
+
+
+
+
+
+==================================================================================================================================================================================================================================================================================
