@@ -57,8 +57,31 @@ Autonomia total de aprendizado com consciencia avançada, evolução exponencial
 ==================================================================================================================================================================================================================================================================================
 Frameworks e Ecossistemas
 
+LLM - Large Language Model
+Como funciona um LLM?
+Precisa de Treinamento de Larga Escala
+Tokenization, Embedding, Attention, Pretraining e Transfer Learning
+
+RAG - Retrieval Augmented Generation
+Processo que a IA combina um Modelo de recuperação de informação com um LLM
+É a conexao de um modelo de LLM a sua base de dados, gerando respostas relevantes e contextualizadas ao seu cenário  
+
+Agentes de IA são sistemas de software que usam a IA para alcançar objetivos
+Oferece Racíocinio, Ação, Coleta de informações, Colaboração e Auto aprimoramento
+
+==================================================================================================================================================================================================================================================================================
+IA aplicada em Cyber
+
+Blue Team, Red Team e Cyber Crime
+Podemos usar uma IA no ambito do Blue team para aumentar a segurança, Exemplo é ser utilizada para ler logs do SIEM ou alimentar ela com uma base de dados de email de phishing e colocar ela para analisar todos os email que são recebidos
+
+==================================================================================================================================================================================================================================================================================
 
 
+==================================================================================================================================================================================================================================================================================
+
+
+==================================================================================================================================================================================================================================================================================
 
 
 ==================================================================================================================================================================================================================================================================================
