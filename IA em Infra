@@ -74,14 +74,31 @@ IA aplicada em Cyber
 
 Blue Team, Red Team e Cyber Crime
 Podemos usar uma IA no ambito do Blue team para aumentar a segurança, Exemplo é ser utilizada para ler logs do SIEM ou alimentar ela com uma base de dados de email de phishing e colocar ela para analisar todos os email que são recebidos
+Assim como no Blue Team também podemos utilizar a IA no Red Team para encontrar vulnerabilidades em uma ambinete. Exemplo é criar uma campanha de phising ou fazer uma varredura e reconhecimento da rede
+
+Os criminosos utilizam a IA no Cyber crime criando Phishings e engenharia social totalmente personalizados a vitima, Deepfakes de audio e videos para se passar por outras pessoas e criando malwares inteligentes e evasão automatica  
+
+==================================================================================================================================================================================================================================================================================
+Ameaças Contra o Sistema de IA
+
+Vulnerabilidades de LLMs
+Alucinação - gerar informações incorretas com alta confiança
+Memória indesejada - exposição de informações sensíveis durante interação
+Bias & Fairness - viés introduzido nos dados de treino
+Ataques adversariais textuais - manipulação de inputs para forçar erros
+Exposição de dados de treinamento - risco de extrair dados proprietários ou sensíveis
 
 ==================================================================================================================================================================================================================================================================================
 
 
-==================================================================================================================================================================================================================================================================================
 
 
 ==================================================================================================================================================================================================================================================================================
 
 
+
+
 ==================================================================================================================================================================================================================================================================================
+
+
+
